@@ -1,0 +1,26 @@
+.box{
+    width: 250px;
+    height: 250px;
+}
+#red{
+    
+    background-color: red;
+}
+#green{
+    background-color: green;
+    position: relative;
+    left: 350px;
+    bottom:250px;
+}
+#black{
+    background-color: black;
+    position: relative;
+    left: 650px;
+    bottom: 500px;
+}
+#blue{
+    background-color: blue;
+    position: relative;
+    left: 950px;
+    bottom: 750px;
+}

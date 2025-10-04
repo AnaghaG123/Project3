@@ -1,0 +1,14 @@
+div span{
+    color: red;
+    font-size: 100px;
+}
+div>span{
+    font-style: italic;
+}
+h1~p{
+    background-color: pink;
+}
+h1+p{
+    font-weight: 900;
+    font-style: italic;
+}
